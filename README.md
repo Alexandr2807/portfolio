@@ -14,48 +14,54 @@
 
 ## Избранные проекты
 
-MVP означает, что собран основной сценарий. Prototype обозначает частичную реализацию. Для командных работ привожу только согласованный с границами своей роли разбор. Данных о продажах и промышленной эксплуатации здесь нет.
+MVP означает, что собран основной сценарий. Prototype обозначает частичную реализацию. Для командных работ привожу описание своей роли и проектную схему. Данных о продажах и промышленной эксплуатации здесь нет.
 
 ### Python Mentor · MVP
 
 Новичку трудно понять, где ошибся в Python. Платформа принимает файл из урока и сохраняет разбор. Проектировал путь ученика, backend и проверку через LLM.
 
-*Next.js, FastAPI, SQLite, OpenRouter*  
+*Next.js, FastAPI, SQLite, OpenRouter*
+
 [Кейс](cases/python-mentor.md) · [Репозиторий](https://github.com/Alexandr2807/python-mentor) · [Ключевой код](https://github.com/Alexandr2807/python-mentor/blob/HEAD/backend/app/routes/learning.py)
 
 ### AI Business Assistant · MVP
 
 Владелец салона видит пустые окна в расписании. Бот собирает контекст и предлагает направления проверки. Инициировал проект, проектировал диалог, тарифные сценарии, промпты и структуру сервиса.
 
-*Python, Telegram Bot API, httpx, LLM*  
+*Python, Telegram Bot API, httpx, LLM*
+
 [Кейс](cases/ai-business-assistant.md) · [Репозиторий](https://github.com/Alexandr2807/AI_Business_Bot) · [Ключевой код](https://github.com/Alexandr2807/AI_Business_Bot/blob/HEAD/core/bot_router.py)
 
 ### LeadOps System · Prototype
 
 Посетителю сайта нужен быстрый контакт. Форма собирает заявку и отправляет её на настроенный адрес либо открывает Telegram при отсутствии настройки. Проектировал форму, данные заявки, уведомления и путь менеджера.
 
-*HTML, CSS, JavaScript, Apps Script*  
+*HTML, CSS, JavaScript, Apps Script*
+
 [Кейс](cases/leadops-system.md) · [Репозиторий](https://github.com/Alexandr2807/leadops-studio) · [Ключевой код](https://github.com/Alexandr2807/leadops-studio/blob/HEAD/assets/js/form.js) · [Сайт](https://alexandr2807.github.io/leadops-studio/)
 
 ### AlphaForge Autopilot · Concept
 
 В торговом агенте важно объяснить, почему действие разрешено. На хакатоне проработали независимый контроль риска. Участвовал в проектировании агента, риск-модуля, AI-слоя и организации командной разработки.
 
-*Python, API, LLM, SQLite/JSONL*  
+*Python, API, LLM, SQLite/JSONL*
+
 [Кейс](cases/alphaforge-autopilot.md) · Командный проект. Код и демо закрыты.
 
 ### QR Access System · MVP учебный
 
 На входе в университет проверяющему нужен однозначный статус. В команде проработали выдачу и проверку QR-пропуска. Продумывал логику, распределял задачи, обсуждал реализацию и помог довести идею до MVP.
 
-*Web, база данных, QR*  
+*Web, база данных, QR*
+
 [Кейс](cases/qr-access-system.md) · Командный проект. Код и демо закрыты.
 
 ### Telegram Bots & Automation · MVP
 
 В переписке легко потерять контакт. Бот проводит клиента по анкете, сохраняет заявку и уведомляет менеджера. Работал над автоматизацией приёма заявок в Telegram.
 
-*Python, python-telegram-bot, JSON, Google Sheets*  
+*Python, python-telegram-bot, JSON, Google Sheets*
+
 [Кейс](cases/telegram-automation.md) · [Репозиторий](https://github.com/Alexandr2807/lead_capture_bot) · [Ключевой код](https://github.com/Alexandr2807/lead_capture_bot/blob/HEAD/main.py)
 
 ## Что я умею
